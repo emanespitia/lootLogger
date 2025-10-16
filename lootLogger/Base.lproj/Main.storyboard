@@ -47,29 +47,47 @@
                             </constraints>
                         </view>
                         <prototypes>
-                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier=" UITableViewCell" textLabel="eCF-yf-X88" detailTextLabel="6Jh-y5-9rG" style="IBUITableViewCellStyleValue1" id="e2o-He-4PK">
-                                <rect key="frame" x="0.0" y="110" width="393" height="51"/>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ItemCell" rowHeight="65" id="e2o-He-4PK" customClass="ItemCell" customModule="lootLogger" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="110" width="393" height="65"/>
                                 <autoresizingMask key="autoresizingMask"/>
                                 <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="e2o-He-4PK" id="Z8B-WJ-3Y7">
-                                    <rect key="frame" x="0.0" y="0.0" width="393" height="51"/>
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="65"/>
                                     <autoresizingMask key="autoresizingMask"/>
                                     <subviews>
-                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="eCF-yf-X88">
-                                            <rect key="frame" x="20" y="19" width="25" height="14.333333333333334"/>
-                                            <autoresizingMask key="autoresizingMask"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalCompressionResistancePriority="749" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cbN-rP-mhZ">
+                                            <rect key="frame" x="20" y="21.333333333333332" width="31" height="43.666666666666671"/>
+                                            <fontDescription key="fontDescription" style="UICTFontTextStyleCaption1"/>
+                                            <color key="textColor" systemColor="secondaryLabelColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uGp-SA-rQJ">
+                                            <rect key="frame" x="20" y="0.0" width="42" height="21"/>
+                                            <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
                                             <nil key="textColor"/>
                                             <nil key="highlightedColor"/>
                                         </label>
-                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Detail" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="6Jh-y5-9rG">
-                                            <rect key="frame" x="340.33333333333331" y="19" width="32.666666666666664" height="14.333333333333334"/>
-                                            <autoresizingMask key="autoresizingMask"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tzh-EK-WUU">
+                                            <rect key="frame" x="331" y="22" width="42" height="21"/>
+                                            <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
                                             <nil key="textColor"/>
                                             <nil key="highlightedColor"/>
                                         </label>
                                     </subviews>
+                                    <constraints>
+                                        <constraint firstItem="cbN-rP-mhZ" firstAttribute="firstBaseline" secondItem="uGp-SA-rQJ" secondAttribute="baseline" constant="20.333333333333332" symbolType="layoutAnchor" id="38q-P0-zpb"/>
+                                        <constraint firstAttribute="bottom" secondItem="cbN-rP-mhZ" secondAttribute="bottom" id="Mrn-jO-4eW"/>
+                                        <constraint firstAttribute="trailing" secondItem="tzh-EK-WUU" secondAttribute="trailing" constant="20" symbolic="YES" id="Oup-rd-dOi"/>
+                                        <constraint firstItem="cbN-rP-mhZ" firstAttribute="leading" secondItem="Z8B-WJ-3Y7" secondAttribute="leading" constant="20" symbolic="YES" id="ZOp-ym-ybj"/>
+                                        <constraint firstItem="uGp-SA-rQJ" firstAttribute="top" secondItem="Z8B-WJ-3Y7" secondAttribute="top" id="Ziz-5k-40Z"/>
+                                        <constraint firstItem="uGp-SA-rQJ" firstAttribute="leading" secondItem="Z8B-WJ-3Y7" secondAttribute="leading" constant="20" symbolic="YES" id="jDo-uQ-acL"/>
+                                        <constraint firstItem="tzh-EK-WUU" firstAttribute="centerY" secondItem="Z8B-WJ-3Y7" secondAttribute="centerY" id="puK-X8-kuc"/>
+                                    </constraints>
                                 </tableViewCellContentView>
+                                <connections>
+                                    <outlet property="nameLabel" destination="uGp-SA-rQJ" id="J3a-5u-Mwh"/>
+                                    <outlet property="serialNumberLabel" destination="cbN-rP-mhZ" id="k1s-YO-lwv"/>
+                                    <outlet property="valueLabel" destination="tzh-EK-WUU" id="IuG-px-4bZ"/>
+                                </connections>
                             </tableViewCell>
                         </prototypes>
                         <connections>
@@ -84,6 +102,9 @@
         </scene>
     </scenes>
     <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
